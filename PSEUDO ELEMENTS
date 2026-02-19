@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navbar</title>
+    <style>
+    body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+    .WEBSITE {
+    overflow: hidden;
+    background-color: #1a1919;
+    }
+    .WEBSITE a {
+    float: right;
+    color: #faf8f8;
+    padding: 14px 16px;
+    font-size: 17px;
+    }
+    .WEBSITE a:hover {
+    background-color: #bfbbe9;
+    color: black;
+    }
+    h1::after{
+        content:"😀";
+    }
+    </style>
+</head>
+<body>
+    <h1>HELLO!!!!</h1>
+    <p>This is my website.</p>
+    <div class="WEBSITE">
+    <a href="#home">Home</a><br><br>
+    <a href="#about">About</a><br><br>
+    <a href="#contact">Contact</a><br><br>
+    <a href="#login">Login</a><br><br>
+    <a href="#register">Register</a><br><br>
+    </div>
+</body>
+</html>
